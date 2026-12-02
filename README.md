@@ -6,6 +6,7 @@
 
 ### Projects
 
+- [**meow-desktop**](https://github.com/xxxxzb/meow-desktop) — 纯 Rust 原生 GPU 渲染的 macOS 代理客户端，托管 `meow-rs` 内核（Rust + Rune）
 - [**git-graph-rs**](https://github.com/xxxxzb/git-graph-rs) — 零 Electron 的 macOS 原生 Git 提交图谱客户端（Rust + GPUI + `gix`，~28 MB）
 - [**gpui-kit-mcp**](https://github.com/xxxxzb/gpui-kit-mcp) — 让 AI Agent 读取并操作原生 GPUI 桌面应用语义树的 MCP Server
 - [**refactoring-ui-skill**](https://github.com/xxxxzb/refactoring-ui-skill) — 基于 *Refactoring UI* 整理的 AI Agent 设计规则与评测集（151 条规则 / 9-case Eval）
