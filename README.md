@@ -4,6 +4,10 @@
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/xxxxzb/xxxxzb/output/github-contribution-grid-snake.svg">
 </picture>
 
+### Featured
+
+- [**meowoo**](https://github.com/xxxxzb/meowoo) — 纯 Rust 原生 GPU 渲染的 macOS 代理客户端，托管 `meow-rs` 内核（Rust + Rune，双二进制常驻 ~16.8 MiB）
+
 ### AI Native
 
 - [**gpui-kit-mcp**](https://github.com/xxxxzb/gpui-kit-mcp) — 让 AI Agent 读取并操作原生 GPUI 桌面应用语义树的 MCP Server
@@ -12,7 +16,6 @@
 
 ### Rust & Native
 
-- [**meowoo**](https://github.com/xxxxzb/meowoo) — 纯 Rust 原生 GPU 渲染的 macOS 代理客户端，托管 `meow-rs` 内核（Rust + Rune，双二进制常驻 ~16.8 MiB）
 - [**git-graph-rs**](https://github.com/xxxxzb/git-graph-rs) — 零 Electron 的 macOS 原生 Git 提交图谱客户端（Rust + GPUI + `gix`，~28 MB）
 - [**type-bridge-rs**](https://github.com/xxxxzb/type-bridge-rs) — 用手机浏览器通过 Wi-Fi 给电脑打字的轻量局域网工具（Rust / Axum / Tokio，跨平台单文件）
 
